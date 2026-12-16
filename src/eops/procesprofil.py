@@ -83,11 +83,12 @@ def procesprofil(factory: dict, runs=None) -> dict:
     rows.sort(key=lambda r: -r["kw_i_drift"])
     heavy = [r for r in rows if r["kategori"] == "tung"]
     milde = _og([r["proces"] for r in rows if r["kategori"] == "mild"])
+    tunge = ["{} ({} kW)".format(r["proces"], r["kw_i_drift"]) for r in heavy]
     return {
         "processer": rows,
         "timespænd": {"pris_kr_pr_kwh": roundn(d_price, 3), "co2_g_pr_kwh": jsround(d_co2),
                       "forklaring": f"Forskellen mellem de 10 % dyreste/sorteste og de 10 % billigste/grønneste {'bemandede ' if staffed else ''}timer i horisonten. "
                                     "værdi_pr_time er, hvad én driftstime af processen er værd at flytte fra den ene ende til den anden."},
-        "opsummering": (f"{_og([f'{r['proces']} ({r['kw_i_drift']} kW)' for r in heavy])} {'er de tunge processer' if len(heavy) > 1 else 'er den tunge proces'}. "
+        "opsummering": (f"{_og(tunge)} {'er de tunge processer' if len(heavy) > 1 else 'er den tunge proces'}. "
                         f"Læg {'dem' if len(heavy) > 1 else 'den'} i de grønne timer, og brug de sorte timer til {milde or 'de lettere processer'}.") if heavy else None,
     }
