@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_eops_suggestion_user,eops.suggestion user,model_eops_suggestion,mrp.group_mrp_user,1,1,1,1
+access_eops_settings_user,eops.settings user,model_eops_settings,mrp.group_mrp_user,1,0,0,0
+access_eops_settings_manager,eops.settings manager,model_eops_settings,mrp.group_mrp_manager,1,1,1,1
+access_eops_tariff_period_user,eops.tariff.period user,model_eops_tariff_period,mrp.group_mrp_user,1,0,0,0
+access_eops_tariff_period_manager,eops.tariff.period manager,model_eops_tariff_period,mrp.group_mrp_manager,1,1,1,1

@@ -1,0 +1,7 @@
+# Made by the AL compiler and VS Code, and the personal launch.json (tenant): not in git.
+.alpackages/
+.alcache/
+.snapshots/
+*.app
+.vscode/launch.json
+rad.json

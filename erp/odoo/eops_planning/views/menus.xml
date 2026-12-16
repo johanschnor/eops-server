@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_eops_suggestions" name="Move Suggestions (EOPS)" parent="mrp.menu_mrp_manufacturing" action="action_eops_suggestions" sequence="90" groups="mrp.group_mrp_user"/>
+    <menuitem id="menu_eops_settings" name="EOPS Setup" parent="mrp.menu_mrp_configuration" action="action_eops_settings" sequence="90" groups="mrp.group_mrp_manager"/>
+</odoo>

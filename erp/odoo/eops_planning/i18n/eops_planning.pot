@@ -1,0 +1,837 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* eops_planning
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
+"PO-Revision-Date: 2026-12-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+#, python-format
+msgid "%(n)s suggestions fetched. They save %(kr)s %(cur)s and %(co2)s kg CO2 in total."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_eops_tariff_period__from_month
+msgid "1–12. Empty = all year."
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+msgid "A split needs a new manufacturing order. Split the order yourself."
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_suggestion_list
+msgid "Accept"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_suggestion__status__accepted
+msgid "Accepted"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__api_key
+msgid "API Key"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__at
+msgid "Austria"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_mrp_workcenter__eops_base_kw
+msgid "Base Load (kW)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__be
+msgid "Belgium"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__priority__co2
+msgid "CO2 First"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__co2_saving
+msgid "CO2 Saving (kg)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__company_id
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__company_id
+msgid "Company"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__create_uid
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__create_uid
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__create_date
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__create_date
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__crew_per_hour
+msgid "Crew per Hour"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__old_start
+msgid "Current Start"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_eops_settings__price_area
+msgid "Decides the electricity prices, the CO2 and the time zone. Sweden, Norway, Finland, the Baltics, Spain, Portugal and Greece need an ENTSO-E key on the server."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__dk2
+msgid "Denmark East (DK2)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_eops_settings__address
+msgid "Denmark only: the grid company and its tariff are found from the address."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__dk1
+msgid "Denmark West (DK1)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__description
+msgid "Description"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__display_name
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__display_name
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_settings_form
+msgid "Electricity"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.mrp_workcenter_view_eops
+#: model_terms:ir.ui.view,arch_db:eops_planning.mrp_routing_workcenter_form_view_eops
+msgid "Energy (EOPS)"
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+msgid "EOPS"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model,name:eops_planning.model_eops_tariff_period
+msgid "EOPS Grid Tariff Period"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model,name:eops_planning.model_eops_suggestion
+msgid "EOPS Move Suggestion"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.actions.act_window,help:eops_planning.action_eops_suggestions
+msgid "EOPS reads your manufacturing orders and suggests moving them to the hours with cheaper and greener electricity."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__server_url
+msgid "EOPS Server"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_settings_form
+msgid "EOPS server"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model,name:eops_planning.model_eops_settings
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_settings_form
+#: model:ir.actions.server,name:eops_planning.action_eops_settings
+#: model:ir.ui.menu,name:eops_planning.menu_eops_settings
+msgid "EOPS Setup"
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+#, python-format
+msgid "EOPS: %s"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.actions.server,name:eops_planning.ir_cron_eops_fetch_ir_actions_server
+msgid "EOPS: get move suggestions"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__ee
+msgid "Estonia"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__address
+msgid "Factory Address (for the Grid Tariff)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__batch
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_suggestion_search
+msgid "Fetched"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__fi
+msgid "Finland"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_agreement__fast
+msgid "Fixed Price"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__fixed_price
+msgid "Fixed Price per kWh"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_mrp_workcenter__eops_min_run_hours
+msgid "For furnaces, extruders and reactors: once started, it runs at least this many hours in a row. 0 = no limit."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__fr
+msgid "France"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__from_hour
+msgid "From Hour"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__from_month
+msgid "From Month"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__de
+msgid "Germany and Luxembourg"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_suggestion_list
+msgid "Get Suggestions"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.actions.act_window,help:eops_planning.action_eops_suggestions
+msgid "Get suggestions"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__gr
+msgid "Greece"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__tariff_base
+msgid "Grid Tariff Base per kWh"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_suggestion_search
+msgid "Group By"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_suggestion_search
+msgid "Handled"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__handled_at
+msgid "Handled At"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__hourly_wage
+msgid "Hourly Wage"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_eops_settings__window_hours
+msgid "How far an order may be moved, in hours."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_mrp_workcenter__eops_running_kw
+msgid "How many kW the work center uses while it runs. An estimate is enough to start."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_mrp_routing_workcenter__eops_setup_kwh
+msgid "How many kWh a setup of this operation uses, for example heating a mould."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_mrp_routing_workcenter__eops_kwh_per_unit
+msgid "How many kWh this operation uses per unit on this work center. Leave empty and EOPS estimates it from the work center's running kW and the duration."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_mrp_workcenter__eops_operators
+msgid "How many operators the work center needs per running hour."
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_settings_form
+msgid "https://eops.yourcompany.com"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__id
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__id
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__id
+msgid "ID"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__kind
+msgid "Kind"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_mrp_routing_workcenter__eops_kwh_per_unit
+msgid "kWh per Unit"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__last_fetched
+msgid "Last Fetched"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__last_message
+msgid "Last Message"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__write_uid
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__write_uid
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__write_date
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__write_date
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__lv
+msgid "Latvia"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__lt
+msgid "Lithuania"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__production_id
+msgid "Manufacturing Order"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__max_suggestions
+msgid "Max Suggestions"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__message
+msgid "Message"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_mrp_workcenter__eops_min_rest_hours
+msgid "Minimum Rest (Hours)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_mrp_workcenter__eops_min_run_hours
+msgid "Minimum Run Time (Hours)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_suggestion__kind__flyt
+msgid "Move"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_suggestion_list
+#: model:ir.actions.act_window,name:eops_planning.action_eops_suggestions
+msgid "Move Suggestions"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.ui.menu,name:eops_planning.menu_eops_suggestions
+msgid "Move Suggestions (EOPS)"
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+msgid "Moved"
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+#, python-format
+msgid "Moved by EOPS to start %(start)s: %(reason)s"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__nl
+msgid "Netherlands"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__new_end
+msgid "New End"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__new_start
+msgid "New Start"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__nr
+msgid "No."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__it
+msgid "Northern Italy"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__no5
+msgid "Norway: Bergen (NO5)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__no2
+msgid "Norway: Kristiansand (NO2)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__no1
+msgid "Norway: Oslo (NO1)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__no4
+msgid "Norway: Tromsø (NO4)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__no3
+msgid "Norway: Trondheim (NO3)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__from_text
+msgid "Now"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_mrp_workcenter__eops_min_rest_hours
+msgid "Once stopped, it stays off at least this many hours before it starts again. 0 = no limit."
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+msgid "Only open suggestions can be accepted."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_suggestion__status__open
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_suggestion_search
+msgid "Open"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_mrp_workcenter__eops_operators
+msgid "Operators per Running Hour"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__production_name
+msgid "Order"
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+#, python-format
+msgid "Order %s has started and is not moved automatically."
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+#, python-format
+msgid "Order %s no longer exists. Fetch suggestions again."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_eops_settings__own_tariff
+msgid "Outside Denmark: the grid tariff from your contract. Without it, no grid tariff is counted."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__overtime_premium
+msgid "Overtime Premium %"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__own_tariff
+msgid "Own Grid Tariff"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_settings_form
+msgid "Own grid tariff"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__pallet_places
+msgid "Pallet Places"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__pl
+msgid "Poland"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__pt
+msgid "Portugal"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__price_agreement
+msgid "Power Contract"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__price_area
+msgid "Price Area"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__priority__pris
+msgid "Price First"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__priority
+msgid "Priority"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__product_name
+msgid "Product"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__reason
+msgid "Reason"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_suggestion_list
+msgid "Reject"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_suggestion__status__rejected
+msgid "Rejected"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_mrp_workcenter__eops_running_kw
+msgid "Running kW"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__saving
+msgid "Saving"
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+msgid "Set the EOPS server and its API key under Manufacturing > Configuration > EOPS Setup."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__settings_id
+msgid "Settings"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_mrp_routing_workcenter__eops_setup_kwh
+msgid "Setup kWh"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__shift_end
+msgid "Shift End Hour"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__shift_start
+msgid "Shift Start Hour"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_settings_form
+msgid "Shifts and wages"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__ship_hour
+msgid "Ship Hour"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__es
+msgid "Spain"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_suggestion__kind__del
+msgid "Split"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_agreement__spot
+msgid "Spot Price"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__status
+msgid "Status"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_settings_form
+msgid "Stock and suggestions"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__to_text
+msgid "Suggested"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__surcharge
+msgid "Surcharge per kWh"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_suggestion__kind__byt
+msgid "Swap"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__se1
+msgid "Sweden: Luleå (SE1)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__se4
+msgid "Sweden: Malmö (SE4)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__se3
+msgid "Sweden: Stockholm (SE3)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__se2
+msgid "Sweden: Sundsvall (SE2)"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__ch
+msgid "Switzerland"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__tariff_level
+msgid "Tariff Level"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__tariff_period_ids
+msgid "Tariff Periods"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_eops_settings__server_url
+msgid "The company's own EOPS server, e.g. https://eops.yourcompany.com"
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+#, python-format
+msgid "The EOPS server answered HTTP %s without JSON."
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+#, python-format
+msgid "The EOPS server did not answer: %s"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_eops_settings__api_key
+msgid "The key the server was set up with (EOPS_API_NOEGLE)."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_mrp_workcenter__eops_base_kw
+msgid "The part of the running kW that does not depend on the product: cooling, robot, compressed air."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_eops_suggestion__reason
+msgid "The price and CO2 of the power before and after."
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+msgid "There are no draft, confirmed or started manufacturing orders to move."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.constraint,message:eops_planning.constraint_eops_settings_company_unique
+msgid "There is one EOPS setup per company."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__to_hour
+msgid "To Hour"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__to_month
+msgid "To Month"
+msgstr ""
+
+#. module: eops_planning
+#: model_terms:ir.ui.view,arch_db:eops_planning.eops_suggestion_list
+msgid "Total"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__valid_alone
+msgid "Valid Alone"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_tariff_period__weekdays_only
+msgid "Weekdays Only"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__weekend_staffed
+msgid "Weekend Staffed"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_eops_suggestion__saving
+msgid "What the suggestion saves in power, wages and stock."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_eops_suggestion__valid_alone
+msgid "Whether the suggestion also holds if it is taken without the ones before it."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__window_hours
+msgid "Window Hours"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_suggestion__workcenter
+msgid "Work Center"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,field_description:eops_planning.field_eops_settings__data_consent
+msgid "Send data to my EOPS server"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields,help:eops_planning.field_eops_settings__data_consent
+msgid "Allows the module to send the open manufacturing orders, operations, bills of materials, work centers, stock, open sales and purchase lines and these settings to the EOPS server above. Nothing is sent before this is ticked."
+msgstr ""
+
+#. module: eops_planning
+#. odoo-python
+#: code:addons/eops_planning/models/eops_suggestion.py:0
+msgid "Tick \"Send data to my EOPS server\" under Manufacturing > Configuration > EOPS Setup first. Nothing is sent to the server before that."
+msgstr ""

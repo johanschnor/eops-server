@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="eops_settings_form" model="ir.ui.view">
+        <field name="name">eops.settings.form</field>
+        <field name="model">eops.settings</field>
+        <field name="arch" type="xml">
+            <form string="EOPS Setup">
+                <sheet>
+                    <group>
+                        <group string="EOPS server">
+                            <field name="company_id" invisible="1"/>
+                            <field name="server_url" placeholder="https://eops.yourcompany.com"/>
+                            <field name="api_key" password="True"/>
+                            <field name="data_consent"/>
+                            <field name="last_fetched"/>
+                            <field name="last_message"/>
+                        </group>
+                        <group string="Electricity">
+                            <field name="price_area"/>
+                            <field name="priority"/>
+                            <field name="price_agreement"/>
+                            <field name="fixed_price" invisible="price_agreement != 'fast'"/>
+                            <field name="address" invisible="price_area not in ('DK1', 'DK2')"/>
+                            <field name="tariff_level" invisible="price_area not in ('DK1', 'DK2')"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Shifts and wages">
+                            <field name="shift_start"/>
+                            <field name="shift_end"/>
+                            <field name="weekend_staffed"/>
+                            <field name="hourly_wage"/>
+                            <field name="overtime_premium"/>
+                            <field name="crew_per_hour"/>
+                        </group>
+                        <group string="Stock and suggestions">
+                            <field name="pallet_places"/>
+                            <field name="ship_hour"/>
+                            <field name="max_suggestions"/>
+                            <field name="window_hours"/>
+                        </group>
+                    </group>
+                    <group string="Own grid tariff">
+                        <field name="own_tariff"/>
+                        <field name="tariff_base" invisible="not own_tariff"/>
+                    </group>
+                    <field name="tariff_period_ids" invisible="not own_tariff">
+                        <list editable="bottom">
+                            <field name="from_hour"/>
+                            <field name="to_hour"/>
+                            <field name="surcharge"/>
+                            <field name="weekdays_only"/>
+                            <field name="from_month"/>
+                            <field name="to_month"/>
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_eops_settings" model="ir.actions.server">
+        <field name="name">EOPS Setup</field>
+        <field name="model_id" ref="model_eops_settings"/>
+        <field name="state">code</field>
+        <field name="code">action = model.action_open()</field>
+    </record>
+</odoo>

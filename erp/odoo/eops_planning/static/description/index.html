@@ -1,0 +1,82 @@
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Move manufacturing orders to the hours with cheaper and greener electricity</h2>
+        <h3 class="oe_slogan">Concrete suggestions on your own manufacturing orders, in money and kg CO2, accepted with one click</h3>
+        <div class="oe_span12">
+            <img class="oe_picture oe_screenshot" src="screenshot_suggestions.png" alt="Move suggestions with saving in DKK and kg CO2"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">How it works</h2>
+        <div class="oe_span12">
+            <ol>
+                <li><b>Get Suggestions</b> (Manufacturing &gt; Operations &gt; Move Suggestions) reads your draft, confirmed and started manufacturing orders, their operations, bills of materials and work centers, and sends them to your own EOPS server.</li>
+                <li>The server compares the hours each order could run in: day-ahead electricity price and CO2 hour by hour, your grid tariff, shifts, wages and overtime, stock and shipping times. An order is only suggested moved when the move pays.</li>
+                <li>You see suggestions such as "move WH/MO/00002 from Thursday 12:00 to Thursday 19:00: saves 5,422 DKK and 66 kg CO2", with the reason in prices and grams of CO2.</li>
+                <li><b>Accept</b> moves the order, replans its work orders if it was planned, and logs the move in the chatter. <b>Reject</b> is remembered, so the same move is not suggested again.</li>
+            </ol>
+            <p>A scheduled action can fetch suggestions every day. It is off until you turn it on.</p>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Setup</h2>
+        <div class="oe_span6">
+            <img class="oe_picture oe_screenshot" src="screenshot_setup.png" alt="EOPS Setup"/>
+        </div>
+        <div class="oe_span6">
+            <p>Under Manufacturing &gt; Configuration &gt; EOPS Setup: the address and API key of your EOPS server, price area, power contract, shifts and wages. Outside Denmark you can enter your own grid tariff.</p>
+            <p>On each work center, enter its running kW. When you have measured it, enter kWh per unit on the operation instead.</p>
+            <img class="oe_picture oe_screenshot" src="screenshot_workcenter.png" alt="Energy fields on a work center"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">An accepted move</h2>
+        <div class="oe_span12">
+            <img class="oe_picture oe_screenshot" src="screenshot_moved_order.png" alt="A manufacturing order moved by EOPS, with the reason in the chatter"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Features</h2>
+        <div class="oe_span12">
+            <ul>
+                <li>Day-ahead electricity prices and CO2 hour by hour for Denmark, every EU price zone, Norway and Switzerland (40 price areas)</li>
+                <li>Price first or CO2 first, spot price or fixed price contract</li>
+                <li>Wages, overtime premium, crew, stock, pallet places and shipping hour are counted</li>
+                <li>Danish grid tariffs found from the factory address; your own tariff periods elsewhere</li>
+                <li>kW per work center to start with, kWh per unit per operation when measured</li>
+                <li>Reads open sales and purchase lines too, when Sales and Purchase are installed</li>
+                <li>English and Danish</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Requirements and your data</h2>
+        <div class="oe_span12">
+            <ul>
+                <li><b>External service: an EOPS server.</b> The suggestions are calculated by an EOPS server that your company runs itself, as a Docker container in your own cloud or on your own machine. The module does not work without it.</li>
+                <li><b>Free, no licence or activation key.</b> Start the server with an API key you make yourself (at least 32 characters), for example:<br/>
+                <code>pip install eops-server</code> and <code>EOPS_API_NOEGLE=&lt;your key&gt; eops-server</code>, or <code>docker run -d -p 8080:8080 -v eops-data:/data -e EOPS_API_NOEGLE=&lt;your key&gt; ghcr.io/johanschnor/eops-server</code><br/>
+                Then enter the server's address and the same key under EOPS Setup. Need help? Write to the support address.</li>
+                <li><b>Nothing is sent before you allow it.</b> A manager must tick "Send data to my EOPS server" in EOPS Setup. Then the open manufacturing orders, operations, bills of materials, work centers, stock, open sales and purchase lines and the EOPS settings are sent to your own EOPS server only. Nothing is sent to us or to any other party.</li>
+                <li>Odoo 18, Community or Enterprise, on-premise or Odoo.sh. Depends on Manufacturing (mrp).</li>
+                <li>Not available on Odoo Online, because third-party apps with Python code cannot be installed there.</li>
+            </ul>
+            <p>Questions and support: <a href="mailto:contact.offlist@gmail.com">contact.offlist@gmail.com</a></p>
+        </div>
+    </div>
+</section>

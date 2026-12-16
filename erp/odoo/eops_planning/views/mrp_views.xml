@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Energy per work center: running kW is enough to start; the meter corrects it later. -->
+    <record id="mrp_workcenter_view_eops" model="ir.ui.view">
+        <field name="name">mrp.workcenter.form.eops</field>
+        <field name="model">mrp.workcenter</field>
+        <field name="inherit_id" ref="mrp.mrp_workcenter_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="Energy (EOPS)" name="eops_energy">
+                    <group>
+                        <field name="eops_running_kw"/>
+                        <field name="eops_base_kw"/>
+                        <field name="eops_operators"/>
+                    </group>
+                    <group>
+                        <field name="eops_min_run_hours"/>
+                        <field name="eops_min_rest_hours"/>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- kWh per unit on the operation: this product on this work center. -->
+    <record id="mrp_routing_workcenter_form_view_eops" model="ir.ui.view">
+        <field name="name">mrp.routing.workcenter.form.eops</field>
+        <field name="model">mrp.routing.workcenter</field>
+        <field name="inherit_id" ref="mrp.mrp_routing_workcenter_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="Energy (EOPS)" name="eops_energy">
+                    <field name="eops_kwh_per_unit"/>
+                    <field name="eops_setup_kwh"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="mrp_routing_workcenter_bom_tree_view_eops" model="ir.ui.view">
+        <field name="name">mrp.routing.workcenter.bom.list.eops</field>
+        <field name="model">mrp.routing.workcenter</field>
+        <field name="inherit_id" ref="mrp.mrp_routing_workcenter_bom_tree_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='workcenter_id']" position="after">
+                <field name="eops_kwh_per_unit" optional="show"/>
+                <field name="eops_setup_kwh" optional="hide"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="eops_suggestion_list" model="ir.ui.view">
+        <field name="name">eops.suggestion.list</field>
+        <field name="model">eops.suggestion</field>
+        <field name="arch" type="xml">
+            <list string="Move Suggestions" create="false" edit="false" decoration-muted="status == 'rejected'" decoration-success="status == 'accepted'">
+                <header>
+                    <button name="action_fetch" type="object" string="Get Suggestions" class="btn-primary" display="always"/>
+                </header>
+                <field name="nr"/>
+                <field name="kind"/>
+                <field name="production_id"/>
+                <field name="product_name"/>
+                <field name="workcenter"/>
+                <field name="from_text"/>
+                <field name="to_text"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="saving" sum="Total"/>
+                <field name="co2_saving" sum="Total"/>
+                <field name="valid_alone" optional="show"/>
+                <field name="reason" optional="show"/>
+                <field name="status" widget="badge" decoration-success="status == 'accepted'" decoration-muted="status == 'rejected'"/>
+                <button name="action_accept" type="object" string="Accept" icon="fa-check" invisible="status != 'open'"/>
+                <button name="action_reject" type="object" string="Reject" icon="fa-times" invisible="status != 'open'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="eops_suggestion_search" model="ir.ui.view">
+        <field name="name">eops.suggestion.search</field>
+        <field name="model">eops.suggestion</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="production_name"/>
+                <filter name="open" string="Open" domain="[('status', '=', 'open')]"/>
+                <filter name="handled" string="Handled" domain="[('status', '!=', 'open')]"/>
+                <group expand="0" string="Group By">
+                    <filter name="by_batch" string="Fetched" context="{'group_by': 'batch'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_eops_suggestions" model="ir.actions.act_window">
+        <field name="name">Move Suggestions</field>
+        <field name="res_model">eops.suggestion</field>
+        <field name="view_mode">list</field>
+        <field name="context">{'search_default_open': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Get suggestions</p>
+            <p>EOPS reads your manufacturing orders and suggests moving them to the hours with cheaper and greener electricity.</p>
+        </field>
+    </record>
+</odoo>

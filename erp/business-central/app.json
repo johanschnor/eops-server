@@ -1,0 +1,34 @@
+{
+  "id": "a1175277-9857-42f5-8d01-b3bde2d9c747",
+  "name": "EOPS",
+  "publisher": "EOPS",
+  "version": "0.4.0.0",
+  "brief": "EOPS (Energy-Optimized Production Scheduling): move production orders to cheaper and greener hours, every delivery kept.",
+  "description": "Sends production orders, items, routings, work centers and what was run to the company's own EOPS server and shows the moves it suggests: move, swap or split production orders into cheaper and greener hours with every delivery kept. Accepting a suggestion changes planned or firm planned production orders and refreshes them forward. Adds an EOPS box to the Production Planner role center and read-only API pages for the manufacturing data.",
+  "platform": "24.0.0.0",
+  "application": "24.0.0.0",
+  "runtime": "13.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "features": [
+    "NoImplicitWith",
+    "TranslationFile"
+  ],
+  "target": "Cloud",
+  "dependencies": [],
+  "resourceExposurePolicy": {
+    "allowDebugging": false,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  },
+  "logo": "docs/logo.png",
+  "url": "https://github.com/johanschnor/eops-server",
+  "EULA": "https://github.com/johanschnor/eops-server/blob/main/LICENSE",
+  "privacyStatement": "https://johanschnor.github.io/eops/privatliv/",
+  "help": "https://johanschnor.github.io/eops/hjaelp/",
+  "contextSensitiveHelpUrl": "https://johanschnor.github.io/eops/hjaelp/"
+}

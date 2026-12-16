@@ -1,0 +1,1431 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="da-DK" original="EOPS">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 2787492078 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EOPS</source>
+          <target state="translated">EOPS</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Cue - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2787492078 - Field 4101391809 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Saved CO2, 30 Days (kg)</source>
+          <target state="translated">Sparet CO2, 30 dage (kg)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Cue - Field Accepted CO2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2787492078 - Field 2309451591 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Saved, 30 Days (LCY)</source>
+          <target state="translated">Sparet, 30 dage (RV)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Cue - Field Accepted Saving - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2787492078 - Field 3652869830 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Can Save CO2 (kg)</source>
+          <target state="translated">Kan spare CO2 (kg)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Cue - Field Open CO2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2787492078 - Field 3417617748 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Can Save (LCY)</source>
+          <target state="translated">Kan spare (RV)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Cue - Field Open Saving - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2787492078 - Field 1126189269 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Suggestions</source>
+          <target state="translated">Åbne forslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Cue - Field Open Suggestions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2787492078 - Field 1663593181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Primary Key</source>
+          <target state="translated">Primærnøgle</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Cue - Field Primary Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2787492078 - Field 3816417758 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Since</source>
+          <target state="translated">Siden</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Cue - Field Since Filter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3689075294 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EOPS Grid Tariff Period</source>
+          <target state="translated">EOPS-nettarifperiode</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Grid Tariff Period - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3689075294 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target state="translated">Løbenr.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Grid Tariff Period - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3689075294 - Field 740181562 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>From Hour</source>
+          <target state="translated">Fra kl.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Grid Tariff Period - Field From Hour - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3689075294 - Field 3624226754 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>From Month</source>
+          <target state="translated">Fra måned</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Grid Tariff Period - Field From Month - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3689075294 - Field 3868946135 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Surcharge per kWh (LCY)</source>
+          <target state="translated">Tillæg pr. kWh (RV)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Grid Tariff Period - Field Surcharge per kWh - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3689075294 - Field 759183389 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>To Hour</source>
+          <target state="translated">Til kl.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Grid Tariff Period - Field To Hour - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3689075294 - Field 1875611261 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>To Month</source>
+          <target state="translated">Til måned</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Grid Tariff Period - Field To Month - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3689075294 - Field 3976288281 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Weekdays Only</source>
+          <target state="translated">Kun hverdage</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Grid Tariff Period - Field Weekdays Only - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3618701012 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EOPS Meter Reading</source>
+          <target state="translated">EOPS-måleraflæsning</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Meter Reading - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3618701012 - Field 2775609344 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>kWh</source>
+          <target state="translated">kWh</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Meter Reading - Field kWh - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3618701012 - Field 2289560809 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reading Time</source>
+          <target state="translated">Tidspunkt</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Meter Reading - Field Reading Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Move Suggestions</source>
+          <target state="translated">Flytteforslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 3908743385 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Saves CO2 (kg)</source>
+          <target state="translated">Sparer CO2 (kg)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field CO2 Saving (kg) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target state="translated">Løbenr.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 2665147012 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetched At</source>
+          <target state="translated">Hentet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Fetched At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 1796171973 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>From</source>
+          <target state="translated">Fra</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field From Text - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 2079794365 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Handled At</source>
+          <target state="translated">Behandlet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Handled At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 531506087 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Handled By</source>
+          <target state="translated">Behandlet af</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Handled By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 2842094365 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item</source>
+          <target state="translated">Vare</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Item Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <target state="translated">Varenr.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 2882592404 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kind</source>
+          <target state="translated">Slags</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Kind - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 906810745 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New End</source>
+          <target state="translated">Ny slut</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field New Ending Date-Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 2589575854 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Order</source>
+          <target state="translated">Ny ordre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field New Order - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 160055844 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Start</source>
+          <target state="translated">Ny start</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field New Starting Date-Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 4164771839 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Original Start</source>
+          <target state="translated">Oprindelig start</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Original Starting Date-Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 851830778 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Production Order</source>
+          <target state="translated">Produktionsordre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Prod. Order No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 683691527 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order Status</source>
+          <target state="translated">Ordrestatus</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Prod. Order Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 1524474642 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity Share</source>
+          <target state="translated">Andel af antal</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Quantity Share - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 3369789712 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reason</source>
+          <target state="translated">Begrundelse</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Reason - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 472338107 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Result</source>
+          <target state="translated">Resultat</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Result - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 2324708694 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Saves (LCY)</source>
+          <target state="translated">Sparer (RV)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Saving (kr.) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <target state="translated">Status</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 5869237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No.</source>
+          <target state="translated">Nr.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Suggestion No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 520026354 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>To</source>
+          <target state="translated">Til</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field To Text - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 296360313 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Valid Alone</source>
+          <target state="translated">Gyldig alene</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Valid Alone - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 960842168 - Field 4065966391 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Work Center</source>
+          <target state="translated">Arbejdscenter</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Move Suggestion - Field Work Center No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EOPS Setup</source>
+          <target state="translated">EOPS-opsætning</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 3168444338 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Factory Address (for the Grid Tariff)</source>
+          <target state="translated">Fabrikkens adresse (til nettariffen)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Address - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 3849383640 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operators on Duty (0 = No Limit)</source>
+          <target state="translated">Operatører på vagt (0 = ingen grænse)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Crew per Hour - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 3691886331 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetch At</source>
+          <target state="translated">Hent kl.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Fetch At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 1093888583 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetch Daily</source>
+          <target state="translated">Hent dagligt</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Fetch Daily - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 3559369356 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Price (LCY per kWh without Grid Tariff)</source>
+          <target state="translated">Fast pris (RV pr. kWh uden nettarif)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Fixed Price per kWh - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 60549804 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Grid Tariff Base Price per kWh (LCY)</source>
+          <target state="translated">Nettarifens grundpris pr. kWh (RV)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Grid Tariff Base per kWh - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 995116115 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Hourly Wage (LCY)</source>
+          <target state="translated">Timeløn (RV)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Hourly Wage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 1057530169 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Fetched</source>
+          <target state="translated">Sidst hentet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Last Fetched - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 2815593035 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Message</source>
+          <target state="translated">Seneste besked</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Last Message - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 3675515269 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Max. Suggestions</source>
+          <target state="translated">Højst antal forslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Max Suggestions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 3035778463 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Premium Outside the Shift (%)</source>
+          <target state="translated">Tillæg uden for vagten (%)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Overtime Premium % - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 2918209092 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Use Own Grid Tariff</source>
+          <target state="translated">Brug egen nettarif</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Own Grid Tariff - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 4069235644 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pallet Places for Finished Goods</source>
+          <target state="translated">Pallepladser til færdigvarer</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Pallet Places - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 2116472317 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Price Agreement</source>
+          <target state="translated">Prisaftale</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Price Agreement - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 3825879838 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Price Area</source>
+          <target state="translated">Prisområde</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Price Area - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 1663593181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Primary Key</source>
+          <target state="translated">Primærnøgle</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Primary Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 4130293374 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Priority</source>
+          <target state="translated">Prioritet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Priority - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 2575991450 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service Address</source>
+          <target state="translated">Tjenestens adresse</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Service URL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 4196465937 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shift Ends At</source>
+          <target state="translated">Vagten slutter kl.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Shift End Hour - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 138276236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shift Starts At</source>
+          <target state="translated">Vagten starter kl.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Shift Start Hour - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 3262672342 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Goods Ship At</source>
+          <target state="translated">Varerne afsendes kl.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Ship Hour - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 2407466892 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tariff Level</source>
+          <target state="translated">Tarifniveau</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Tariff Level - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 2884250592 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Staffed at Weekends</source>
+          <target state="translated">Bemandet i weekenden</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Weekend Staffed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2493340829 - Field 1499123785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Max. Moved (Hours)</source>
+          <target state="translated">Højst rykket (timer)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOPS Planning Setup - Field Window Hours - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4108058296 - NamedType 1427565258" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EOPS: get move suggestions</source>
+          <target state="translated">EOPS: hent flytteforslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Daily Fetch - NamedType DescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 4087415185" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order %1 has changed since the suggestion was fetched (the start was %2, now %3). Get new suggestions.</source>
+          <target state="translated">Ordre %1 er ændret siden forslaget blev hentet (start var %2, nu %3). Hent nye forslag.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = order, %2 = start then, %3 = start now</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType ChangedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 1492863324" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New order %1: %2 units, start %3, end %4.</source>
+          <target state="translated">Ny ordre %1: %2 stk., start %3, slut %4.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = order, %2 = quantity, %3 = start, %4 = end</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType CreatedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 1114192215" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 suggestions fetched. They save %2 (LCY) and %3 kg CO2 in total.</source>
+          <target state="translated">%1 forslag hentet. Sparer i alt %2 (RV) og %3 kg CO2.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = count, %2 = amount in local currency, %3 = kg</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType FetchedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 156397543" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The service did not answer: %1</source>
+          <target state="translated">Tjenesten svarede ikke: %1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = the error</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType HttpErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 3284203181" size-unit="char" translate="yes" xml:space="preserve">
+          <source>There is no API key. Use the key set as EOPS_API_NOEGLE on your EOPS server, and enter it on the EOPS Setup page.</source>
+          <target state="translated">Der er ingen API-nøgle. Brug nøglen, der er sat som EOPS_API_NOEGLE på jeres EOPS-server, og indsæt den på siden EOPS-opsætning.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType NoKeyErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 1425329136" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The suggestion has already been handled.</source>
+          <target state="translated">Forslaget er allerede behandlet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType NotOpenErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 4011980025" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The service address is missing on the EOPS Setup page.</source>
+          <target state="translated">Tjenestens adresse mangler på siden EOPS-opsætning.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType NoUrlErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 750713676" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order %1 is released. Released orders are not changed automatically, because consumption or output may have been posted. Change the order's start and end yourself.</source>
+          <target state="translated">Ordre %1 er frigivet. Frigivne ordrer ændres ikke automatisk, fordi der kan være bogført forbrug eller afgang. Ret start og slut på ordren selv.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = production order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType ReleasedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 3772934211" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Moved: new start %1, new end %2.</source>
+          <target state="translated">Flyttet: ny start %1, ny slut %2.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = new start, %2 = new end</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType ResultTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 703425172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The service answered: %1</source>
+          <target state="translated">Tjenesten svarede: %1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = the service's message</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType ServiceErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 413813476" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortened to %1 units, ends %2.</source>
+          <target state="translated">Afkortet til %1 stk., slutter %2.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = quantity, %2 = end</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType ShortenedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2187373271 - NamedType 3529261777" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order %1 of %2 units cannot be split: one of the parts would be 0.</source>
+          <target state="translated">Ordre %1 på %2 stk. kan ikke deles: en af delene ville blive 0.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = order, %2 = quantity</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOPS Planning Client - NamedType SplitErr</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EOPS</source>
+          <target state="translated">EOPS</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Control 1178809860 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Accepted, Last 30 Days</source>
+          <target state="translated">Accepteret, sidste 30 dage</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Control Done - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Control 4101391809 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CO2 the accepted suggestions were expected to save in the last 30 days.</source>
+          <target state="translated">CO2, de accepterede forslag var regnet til at spare de sidste 30 dage.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Control Accepted CO2 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Control 2309451591 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>What the accepted suggestions were expected to save in the last 30 days.</source>
+          <target state="translated">Hvad de accepterede forslag var regnet til at spare de sidste 30 dage.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Control Accepted Saving - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Control 2947850557 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Actions</source>
+          <target state="translated">Handlinger</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Control Shortcuts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Action 1464747424 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sends the production orders to EOPS and gets new suggestions.</source>
+          <target state="translated">Sender produktionsordrerne til EOPS og henter nye forslag.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Action Fetch - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Action 1464747424 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Get Suggestions</source>
+          <target state="translated">Hent forslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Action Fetch - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Action 1514883969 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service address, API key, shifts and price agreement.</source>
+          <target state="translated">Tjenestens adresse, API-nøgle, vagter og prisaftale.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Action Setup - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Action 1514883969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup</source>
+          <target state="translated">Opsætning</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Action Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Control 4155090369 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Move Suggestions</source>
+          <target state="translated">Flytteforslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Control Today - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Control 3652869830 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>What the open suggestions save in CO2 from the power.</source>
+          <target state="translated">Hvad de åbne forslag sparer i CO2 fra strømmen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Control Open CO2 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Control 3417617748 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>What the open suggestions save together in power, wages and stock.</source>
+          <target state="translated">Hvad de åbne forslag sparer tilsammen i strøm, løn og lager.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Control Open Saving - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1207740590 - Control 1126189269 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open suggestions to move, swap or split production orders.</source>
+          <target state="translated">Åbne forslag til at flytte, bytte eller dele produktionsordrer.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Activities - Control Open Suggestions - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1955146763 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Own Grid Tariff</source>
+          <target state="translated">Egen nettarif</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Grid Tariff Periods - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1955146763 - Control 740181562 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The first hour of the period, in local time.</source>
+          <target state="translated">Periodens første time, i lokal tid.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Grid Tariff Periods - Control From Hour - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1955146763 - Control 3624226754 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The first month (1-12) the period applies. 0 = all year.</source>
+          <target state="translated">Den første måned (1-12), perioden gælder. 0 = hele året.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Grid Tariff Periods - Control From Month - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1955146763 - Control 3868946135 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>What the grid company adds per kWh in this period, on top of the base price, without VAT. A discount is negative.</source>
+          <target state="translated">Hvad netselskabet lægger på pr. kWh i perioden, oven i grundprisen, uden moms. En rabat er negativ.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Grid Tariff Periods - Control Surcharge per kWh - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1955146763 - Control 759183389 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The hour the period ends (24 = midnight). A period from 22 to 6 runs over midnight.</source>
+          <target state="translated">Timen, perioden slutter (24 = midnat). En periode fra 22 til 6 går over midnat.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Grid Tariff Periods - Control To Hour - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1955146763 - Control 1875611261 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The last month (1-12) the period applies. From 10 to 3 runs over the new year. 0 = all year.</source>
+          <target state="translated">Den sidste måned (1-12), perioden gælder. Fra 10 til 3 går over nytår. 0 = hele året.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Grid Tariff Periods - Control To Month - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1955146763 - Control 3976288281 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The surcharge applies Monday to Friday only.</source>
+          <target state="translated">Tillægget gælder kun mandag til fredag.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Grid Tariff Periods - Control Weekdays Only - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1916767765 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EOPS Meter Readings</source>
+          <target state="translated">EOPS-måleraflæsninger</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Meter Readings - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1916767765 - NamedType 3907048935" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 readings imported.</source>
+          <target state="translated">%1 aflæsninger indlæst.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Meter Readings - NamedType ImportedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1916767765 - NamedType 2545228603" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Choose the CSV file with the meter readings</source>
+          <target state="translated">Vælg CSV-filen med måleraflæsningerne</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Meter Readings - NamedType PickTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 1916767765 - Control 2775609344 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The energy used in that hour or quarter.</source>
+          <target state="translated">Forbruget i den time eller det kvarter.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Meter Readings - Control kWh - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1916767765 - Control 2289560809 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The start of the hour or quarter the reading covers.</source>
+          <target state="translated">Starten af den time eller det kvarter, aflæsningen dækker.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Meter Readings - Control Reading Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1916767765 - Action 1747027429 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import readings from a CSV file with a time and kWh on each line, for example 2026-11-20 10:00;12,5 or 2026-11-20T09:00:00Z,12.5. Lines that are not readings, such as a header, are skipped. A time without a zone is your local time.</source>
+          <target state="translated">Indlæs aflæsninger fra en CSV-fil med et tidspunkt og kWh på hver linje, fx 2026-11-20 10:00;12,5 eller 2026-11-20T09:00:00Z,12.5. Linjer, der ikke er aflæsninger, fx en overskrift, springes over. Et tidspunkt uden tidszone er jeres lokale tid.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Meter Readings - Action ImportCsv - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1916767765 - Action 1747027429 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import CSV</source>
+          <target state="translated">Indlæs CSV</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Meter Readings - Action ImportCsv - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 335127602 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Handled Move Suggestions</source>
+          <target state="translated">Behandlede flytteforslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestion History - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 335127602 - Control 3908743385 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CO2 the move was expected to save.</source>
+          <target state="translated">CO2, flytningen var regnet til at spare.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestion History - Control CO2 Saving (kg) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 335127602 - Control 1796171973 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When the order ran before.</source>
+          <target state="translated">Hvornår ordren kørte før.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestion History - Control From Text - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 335127602 - Control 2079794365 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When the suggestion was handled.</source>
+          <target state="translated">Hvornår forslaget blev behandlet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestion History - Control Handled At - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 335127602 - Control 531506087 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Who handled it.</source>
+          <target state="translated">Hvem der behandlede det.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestion History - Control Handled By - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 335127602 - Control 2842094365 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The item.</source>
+          <target state="translated">Varen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestion History - Control Item Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 335127602 - Control 851830778 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The production order.</source>
+          <target state="translated">Produktionsordren.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestion History - Control Prod. Order No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 335127602 - Control 472338107 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The order's new start and end after it was refreshed.</source>
+          <target state="translated">Ordrens nye start og slut efter genberegning.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestion History - Control Result - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 335127602 - Control 2324708694 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>What the move was expected to save.</source>
+          <target state="translated">Hvad flytningen var regnet til at spare.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestion History - Control Saving (kr.) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 335127602 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Accepted or rejected.</source>
+          <target state="translated">Accepteret eller afvist.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestion History - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 335127602 - Control 520026354 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The suggested time.</source>
+          <target state="translated">Den foreslåede tid.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestion History - Control To Text - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Move Suggestions</source>
+          <target state="translated">Flytteforslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - NamedType 1935520594" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Move production order %1 to %2? It saves %3 (LCY) and %4 kg CO2. The order is refreshed forward from the new start.</source>
+          <target state="translated">Flyt produktionsordre %1 til %2? Det sparer %3 (RV) og %4 kg CO2. Ordren genberegnes fremad fra den nye start.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = order, %2 = new time, %3 = amount in local currency, %4 = kg</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - NamedType AcceptQst</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - NamedType 1182629400" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 suggestions fetched.</source>
+          <target state="translated">%1 forslag hentet.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - NamedType FetchedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 3908743385 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>What the move saves in CO2 from the power.</source>
+          <target state="translated">Hvad flytningen sparer i CO2 fra strømmen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control CO2 Saving (kg) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 1796171973 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When the order runs today.</source>
+          <target state="translated">Hvornår ordren kører i dag.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control From Text - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 2842094365 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The item.</source>
+          <target state="translated">Varen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control Item Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 2882592404 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>move: one order is moved. swap: two orders on the same work center change places. split: the order is shortened and a new order makes the rest. The rows of a suggestion are accepted or rejected together.</source>
+          <target state="translated">flyt: én ordre rykkes. byt: to ordrer på samme arbejdscenter bytter plads. del: ordren afkortes, og en ny ordre laver resten. Rækkerne i et forslag accepteres eller afvises sammen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control Kind - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 2589575854 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For a split: this row becomes a new production order when the suggestion is accepted.</source>
+          <target state="translated">Ved en deling: rækken bliver en ny produktionsordre, når forslaget accepteres.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control New Order - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 851830778 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The production order that is moved.</source>
+          <target state="translated">Produktionsordren, der flyttes.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control Prod. Order No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 683691527 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Released orders are not changed automatically.</source>
+          <target state="translated">Frigivne ordrer ændres ikke automatisk.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control Prod. Order Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 1524474642 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For a split: the share of the order's quantity this row makes.</source>
+          <target state="translated">Ved en deling: den del af ordrens antal, rækken laver.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control Quantity Share - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 3369789712 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The price and CO2 of the power before and after.</source>
+          <target state="translated">Strømmens pris og CO2 før og efter.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control Reason - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 2324708694 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>What the move saves in power, wages and stock.</source>
+          <target state="translated">Hvad flytningen sparer i strøm, løn og lager.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control Saving (kr.) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open, accepted or rejected.</source>
+          <target state="translated">Åben, accepteret eller afvist.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 5869237 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The suggestion's number. No. 2 is calculated with no. 1 taken.</source>
+          <target state="translated">Forslagets nummer. Nr. 2 er regnet med nr. 1 taget.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control Suggestion No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 520026354 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When it should run instead.</source>
+          <target state="translated">Hvornår den skal køre i stedet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control To Text - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 296360313 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Whether the move also holds if it is taken alone.</source>
+          <target state="translated">Om flytningen også holder, hvis den tages alene.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control Valid Alone - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Control 4065966391 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The work center. The order stays on it.</source>
+          <target state="translated">Arbejdscentret. Ordren bliver på det.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Control Work Center No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Action 4201773078 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Accepted and rejected suggestions, and who handled them.</source>
+          <target state="translated">Accepterede og afviste forslag, og hvem der behandlede dem.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Action History - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Action 4201773078 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Handled Suggestions</source>
+          <target state="translated">Behandlede forslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Action History - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Action 187046939 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service address, API key and the factory's shifts and price agreement.</source>
+          <target state="translated">Tjenestens adresse, API-nøgle og fabrikkens skift og prisaftale.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Action SetupAction - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Action 187046939 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup</source>
+          <target state="translated">Opsætning</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Action SetupAction - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Action 2523843450 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Moves the production order (for a swap, both orders) to the new start and refreshes it forward.</source>
+          <target state="translated">Flytter produktionsordren (ved et bytte begge ordrer) til den nye start og genberegner fremad.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Action AcceptAction - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Action 2523843450 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Accept</source>
+          <target state="translated">Accepter</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Action AcceptAction - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Action 1464747424 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sends production orders, items and routings to EOPS and gets new suggestions. Deliveries, stock and crew hold in every suggestion.</source>
+          <target state="translated">Sender produktionsordrer, varer og ruter til EOPS og henter nye forslag. Leveringer, lager og mandskab holder i hvert forslag.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Action Fetch - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Action 1464747424 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Get Suggestions</source>
+          <target state="translated">Hent forslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Action Fetch - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Action 3963482419 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rejects the suggestion (for a swap, both rows). The same move is not suggested again.</source>
+          <target state="translated">Afviser forslaget (ved et bytte begge rækker). Den samme flytning foreslås ikke igen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Action RejectAction - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 304711641 - Action 3963482419 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reject</source>
+          <target state="translated">Afvis</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Move Suggestions - Action RejectAction - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EOPS Setup</source>
+          <target state="translated">EOPS-opsætning</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 3722573713 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Power and Suggestions</source>
+          <target state="translated">Strøm og forslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Electricity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 3691886331 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When the daily fetch runs. The next day's prices in Europe are published around 13:00.</source>
+          <target state="translated">Hvornår den daglige hentning kører. Næste dags priser i Europa offentliggøres omkring kl. 13.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Fetch At - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 1093888583 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gets new suggestions on the job queue every weekday, so they are ready when the planner opens Business Central.</source>
+          <target state="translated">Henter nye forslag i opgavekøen hver hverdag, så de ligger klar, når planlæggeren åbner Business Central.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Fetch Daily - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 3559369356 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The fixed price without the grid tariff, when the price agreement is a fixed price.</source>
+          <target state="translated">Den faste pris uden nettarif, når prisaftalen er fast pris.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Fixed Price per kWh - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 3675515269 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>At most this many suggestions at a time.</source>
+          <target state="translated">Højst så mange forslag ad gangen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Max Suggestions - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 2116472317 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Spot price hour by hour, or a fixed price per kWh. The grid tariff comes on top of both.</source>
+          <target state="translated">Spotpris time for time, eller fast pris pr. kWh. Nettariffen kommer oven i begge.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Price Agreement - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 4130293374 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CO2 first: every suggestion saves CO2 without costing more. Price first: the other way round.</source>
+          <target state="translated">CO2 først: hvert forslag sparer CO2 uden at koste flere kroner. Kroner først: omvendt.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Priority - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 1499123785 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>How many hours an order may at most be moved forward or back.</source>
+          <target state="translated">Hvor mange timer en ordre højst må rykkes frem eller tilbage.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Window Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 649031072 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Factory</source>
+          <target state="translated">Fabrikken</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Factory - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 3168444338 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>In Denmark the address is used to find the grid company and its tariff hour by hour. Outside Denmark use your own grid tariff instead.</source>
+          <target state="translated">I Danmark bruges adressen til at finde netselskabet og dets tarif time for time. Uden for Danmark bruger I jeres egen nettarif i stedet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Address - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 3849383640 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operators on duty, shared between the work centers. 0 = no limit.</source>
+          <target state="translated">Operatører på vagt, delt mellem arbejdscentrene. 0 = ingen grænse.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Crew per Hour - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 995116115 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Hourly wage on the day shift, in local currency. 0 = default (260 DKK).</source>
+          <target state="translated">Timeløn på dagholdet, i regnskabsvaluta. 0 = standard (260 kr.).</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Hourly Wage - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 3035778463 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Premium in percent outside the shift.</source>
+          <target state="translated">Tillæg i procent uden for vagten.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Overtime Premium % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 4069235644 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pallet places for finished goods. 0 = no limit.</source>
+          <target state="translated">Pallepladser til færdigvarer. 0 = ingen grænse.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Pallet Places - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 3825879838 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The electricity price area the factory is in. In Denmark it is DK1 west of the Great Belt and DK2 east of it. Areas outside Denmark and Central Europe need an ENTSO-E key on the EOPS server.</source>
+          <target state="translated">Elprisområdet, fabrikken ligger i. I Danmark er det DK1 vest for Storebælt og DK2 øst for. Områderne uden for Danmark og Centraleuropa kræver en ENTSO-E-nøgle på EOPS-serveren.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Price Area - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 4196465937 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When the shift ends on weekdays.</source>
+          <target state="translated">Hvornår vagten slutter på hverdage.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Shift End Hour - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 138276236 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When the shift starts on weekdays.</source>
+          <target state="translated">Hvornår vagten starter på hverdage.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Shift Start Hour - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 3262672342 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When in the day the goods are collected.</source>
+          <target state="translated">Hvornår på dagen varerne hentes.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Ship Hour - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 2407466892 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The tariff level at the Danish grid company, for example B lav or C.</source>
+          <target state="translated">Tarifniveauet hos det danske netselskab, fx B lav eller C.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Tariff Level - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 2884250592 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Whether there is staff at the weekend.</source>
+          <target state="translated">Om der er bemanding i weekenden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Weekend Staffed - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 3588544722 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Own Grid Tariff</source>
+          <target state="translated">Egen nettarif</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control GridTariff - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 60549804 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>What the grid tariff costs per kWh in every hour, without VAT, in local currency.</source>
+          <target state="translated">Hvad nettariffen koster pr. kWh i alle timer, uden moms, i regnskabsvaluta.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Grid Tariff Base per kWh - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 2918209092 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Use the base price and periods below as the grid tariff instead of looking it up by the Danish address. Needed outside Denmark when the grid tariff varies over the day.</source>
+          <target state="translated">Brug grundprisen og perioderne herunder som nettarif i stedet for at slå den op ud fra den danske adresse. Nødvendigt uden for Danmark, når nettariffen varierer over døgnet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Own Grid Tariff - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 2187938695 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service</source>
+          <target state="translated">Tjenesten</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Service - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 1326045199 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The key set as EOPS_API_NOEGLE on your EOPS server. It is stored encrypted and not shown again.</source>
+          <target state="translated">Nøglen, der er sat som EOPS_API_NOEGLE på jeres EOPS-server. Den gemmes krypteret og vises ikke igen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control ApiKeyField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 1326045199 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Key</source>
+          <target state="translated">API-nøgle</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control ApiKeyField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 1057530169 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When the suggestions were last fetched.</source>
+          <target state="translated">Hvornår forslagene sidst blev hentet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Last Fetched - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 2815593035 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The answer from the last fetch.</source>
+          <target state="translated">Svaret fra sidste hentning.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Last Message - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 2575991450 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The address of your EOPS server, for example https://eops.&lt;name&gt;.westeurope.azurecontainerapps.io.</source>
+          <target state="translated">Adressen på jeres EOPS-server, fx https://eops.&lt;navn&gt;.westeurope.azurecontainerapps.io.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Service URL - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Control 3585992484 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Grid Tariff Periods</source>
+          <target state="translated">Nettarifperioder</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control TariffPeriods - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Action 122229342 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import the factory's meter readings from a CSV file, so the service learns each work center's real power. Not needed in Denmark when the EOPS server reads Eloverblik.</source>
+          <target state="translated">Indlæs fabrikkens måleraflæsninger fra en CSV-fil, så tjenesten lærer hvert arbejdscenters rigtige effekt. Ikke nødvendigt i Danmark, når EOPS-serveren læser Eloverblik.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Action MeterReadings - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Action 122229342 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Meter Readings</source>
+          <target state="translated">Måleraflæsninger</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Action MeterReadings - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Action 537854841 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the list of move suggestions.</source>
+          <target state="translated">Åbn listen med flytteforslag.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Action Suggestions - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2493340829 - Action 537854841 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Move Suggestions</source>
+          <target state="translated">Flytteforslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Action Suggestions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3784768988 - Control 1403369256 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1176771579">
+          <source>How many kWh this operation uses per unit on this work center. Measure it on the machine, with a meter during a test run, or leave it empty and EOPS estimates it from the work center's running kW and the run time.</source>
+          <target state="translated">Hvor mange kWh operationen bruger pr. stk. på dette arbejdscenter. Mål det på maskinen eller med en måler under et prøveløb, eller lad feltet stå tomt, så skønner EOPS det ud fra arbejdscenterets kW i drift og operationstiden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOPS Routing Lines - Control EOPS kWh per Unit - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3784768988 - Control 1561066862 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1176771579">
+          <source>How many kWh a setup of this operation uses, for example heating a mould. Empty means none.</source>
+          <target state="translated">Hvor mange kWh en opstilling af operationen bruger, fx opvarmning af en form. Tom betyder ingen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOPS Routing Lines - Control EOPS Setup kWh - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3492669273 - Control 2948756821 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2250812146">
+          <source>Energy (EOPS)</source>
+          <target state="translated">Energi (EOPS)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOPS Work Center Card - Control EOPSEnergy - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3492669273 - Control 2711963124 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2250812146">
+          <source>The part of the running kW that does not depend on the item: cooling, robot, compressed air.</source>
+          <target state="translated">Den del af kW i drift, der ikke afhænger af varen: køling, robot, trykluft.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOPS Work Center Card - Control EOPS Base kW - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3492669273 - Control 2330004074 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2250812146">
+          <source>Once the work center has stopped, it stays off at least this many hours before it starts again. 0 = no limit.</source>
+          <target state="translated">Når arbejdscentret er stoppet, står det mindst så mange timer, før det starter igen. 0 = ingen grænse.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOPS Work Center Card - Control EOPS Min. Rest Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3492669273 - Control 3542275321 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2250812146">
+          <source>For furnaces, extruders and reactors: once the work center has started, it runs at least this many hours in a row. 0 = no limit.</source>
+          <target state="translated">For ovne, ekstrudere og reaktorer: når arbejdscentret er startet, kører det mindst så mange timer i træk. 0 = ingen grænse.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOPS Work Center Card - Control EOPS Min. Run Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3492669273 - Control 118446886 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2250812146">
+          <source>How many operators the work center needs per running hour.</source>
+          <target state="translated">Hvor mange operatører arbejdscentret kræver pr. driftstime.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOPS Work Center Card - Control EOPS Operators - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3492669273 - Control 3586724486 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2250812146">
+          <source>How many kW the work center uses while it runs. An estimate is enough to start; the meter can correct it later.</source>
+          <target state="translated">Hvor mange kW arbejdscentret bruger, mens det kører. Et skøn er nok til at starte; elmåleren kan rette det senere.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOPS Work Center Card - Control EOPS Running kW - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 626815269 - Field 1403369256 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2671568110">
+          <source>kWh per Unit</source>
+          <target state="translated">kWh pr. stk.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOPS Routing Line - Field EOPS kWh per Unit - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 626815269 - Field 1561066862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2671568110">
+          <source>Setup kWh</source>
+          <target state="translated">kWh pr. opstilling</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOPS Routing Line - Field EOPS Setup kWh - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2691209397 - Field 2711963124 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3433205814">
+          <source>Base Load (kW)</source>
+          <target state="translated">Grundlast (kW)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOPS Work Center - Field EOPS Base kW - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2691209397 - Field 2330004074 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3433205814">
+          <source>Minimum Rest (Hours)</source>
+          <target state="translated">Mindste pause (timer)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOPS Work Center - Field EOPS Min. Rest Hours - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2691209397 - Field 3542275321 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3433205814">
+          <source>Minimum Run Time (Hours)</source>
+          <target state="translated">Mindste driftstid (timer)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOPS Work Center - Field EOPS Min. Run Hours - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2691209397 - Field 118446886 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3433205814">
+          <source>Operators per Running Hour</source>
+          <target state="translated">Operatører pr. driftstime</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOPS Work Center - Field EOPS Operators - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2691209397 - Field 3586724486 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3433205814">
+          <source>Running kW</source>
+          <target state="translated">kW i drift</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOPS Work Center - Field EOPS Running kW - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2696511998 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Price Agreement</source>
+          <target state="translated">Prisaftale</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Agreement - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2696511998 - EnumValue 744835066 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Price</source>
+          <target state="translated">Fast pris</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Agreement - EnumValue Fixed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2696511998 - EnumValue 884743756 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Spot Price</source>
+          <target state="translated">Spotpris</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Agreement - EnumValue Spot - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Price Area</source>
+          <target state="translated">Prisområde</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3105245423 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AT (Austria)</source>
+          <target state="translated">AT (Østrig)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue AT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 573812905 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>BE (Belgium)</source>
+          <target state="translated">BE (Belgien)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue BE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3223824621 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CH (Switzerland)</source>
+          <target state="translated">CH (Schweiz)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue CH - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 1899891083 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DE (Germany and Luxembourg)</source>
+          <target state="translated">DE (Tyskland og Luxembourg)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue DE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3253187194 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DK1 (Denmark West)</source>
+          <target state="translated">DK1 (Vestdanmark)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue DK1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 1340097343 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DK2 (Denmark East)</source>
+          <target state="translated">DK2 (Østdanmark)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue DK2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 1850995660 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EE (Estonia)</source>
+          <target state="translated">EE (Estland)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue EE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 2188813706 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ES (Spain)</source>
+          <target state="translated">ES (Spanien)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue ES - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 1253441345 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FI (Finland)</source>
+          <target state="translated">FI (Finland)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue FI - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 4104106384 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FR (France)</source>
+          <target state="translated">FR (Frankrig)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue FR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 2738241023 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>GR (Greece)</source>
+          <target state="translated">GR (Grækenland)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue GR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 960171255 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IT (Northern Italy)</source>
+          <target state="translated">IT (Norditalien)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue IT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3115846252 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>LT (Lithuania)</source>
+          <target state="translated">LT (Litauen)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue LT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 96272190 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>LV (Latvia)</source>
+          <target state="translated">LV (Letland)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue LV - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3930849894 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>NL (Netherlands)</source>
+          <target state="translated">NL (Holland)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue NL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 1987455204 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>NO1 (Norway: Oslo)</source>
+          <target state="translated">NO1 (Norge: Oslo)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue NO1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 2625151821 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>NO2 (Norway: Kristiansand)</source>
+          <target state="translated">NO2 (Norge: Kristiansand)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue NO2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3262848438 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>NO3 (Norway: Trondheim)</source>
+          <target state="translated">NO3 (Norge: Trondheim)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue NO3 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3093939415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>NO4 (Norway: Tromsø)</source>
+          <target state="translated">NO4 (Norge: Tromsø)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue NO4 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3731636032 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>NO5 (Norway: Bergen)</source>
+          <target state="translated">NO5 (Norge: Bergen)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue NO5 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 2076901176 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PL (Poland)</source>
+          <target state="translated">PL (Polen)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue PL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 1270295536 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PT (Portugal)</source>
+          <target state="translated">PT (Portugal)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue PT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 2143328729 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>SE1 (Sweden: Luleå)</source>
+          <target state="translated">SE1 (Sverige: Luleå)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue SE1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 1505632112 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>SE2 (Sweden: Sundsvall)</source>
+          <target state="translated">SE2 (Sverige: Sundsvall)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue SE2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 867935495 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>SE3 (Sweden: Stockholm)</source>
+          <target state="translated">SE3 (Sverige: Stockholm)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue SE3 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 1036844518 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>SE4 (Sweden: Malmö)</source>
+          <target state="translated">SE4 (Sverige: Malmö)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue SE4 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 118567381 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Priority</source>
+          <target state="translated">Prioritet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Priority - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 118567381 - EnumValue 3080833162 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CO2 First</source>
+          <target state="translated">CO2 først</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Priority - EnumValue CO2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 118567381 - EnumValue 3635338911 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Price First</source>
+          <target state="translated">Kroner først</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Priority - EnumValue Price - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 281451947 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <target state="translated">Status</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Suggestion Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 281451947 - EnumValue 346708723 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Accepted</source>
+          <target state="translated">Accepteret</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Suggestion Status - EnumValue Accepted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 281451947 - EnumValue 4259830144 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open</source>
+          <target state="translated">Åben</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Suggestion Status - EnumValue Open - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 281451947 - EnumValue 496445946 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rejected</source>
+          <target state="translated">Afvist</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Suggestion Status - EnumValue Rejected - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 1402648610 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EOPS planning (read)</source>
+          <target state="translated">EOPS planning (read)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet EOPS PLANNING READ - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 1119611983 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EOPS move suggestions</source>
+          <target state="translated">EOPS flytteforslag</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet EOPS PLANNING USER - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

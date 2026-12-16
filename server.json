@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.johanschnor/eops-server",
+  "title": "EOPS",
+  "description": "Hourly day-ahead electricity price and CO₂ for every EU price zone, and moves of production orders to the cheapest and greenest hours.",
+  "repository": { "url": "https://github.com/johanschnor/eops-server", "source": "github" },
+  "version": "2026.12.16",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "eops-server",
+      "version": "2026.12.16",
+      "runtimeHint": "uvx",
+      "transport": { "type": "stdio" },
+      "packageArguments": [],
+      "environmentVariables": [
+        { "name": "ENTSOE_API_TOKEN", "description": "Free ENTSO-E key, only for Ireland (IE).", "isRequired": false, "isSecret": true, "format": "string" },
+        { "name": "EOPS_DATA_DIR", "description": "An EOPS server's data folder, for move suggestions on the company's own production orders.", "isRequired": false, "format": "string" }
+      ]
+    }
+  ]
+}

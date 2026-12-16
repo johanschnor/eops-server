@@ -1,0 +1,4 @@
+{
+  "mandatoryAffixes": ["EOPS"],
+  "supportedCountries": ["DK", "DE", "LU", "NL", "BE", "FR", "AT", "CH", "PL", "IT", "SE", "NO", "FI", "EE", "LV", "LT", "ES", "PT", "GR"]
+}
