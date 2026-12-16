@@ -40,6 +40,8 @@ def build_server():
 
 
 def main():
+    import logging
+    logging.getLogger("httpx").setLevel(logging.WARNING)
     build_server().run("stdio")
 
 

@@ -4,12 +4,12 @@
   "title": "EOPS",
   "description": "Hourly day-ahead power price and CO₂ for every EU price zone; moves production to green hours.",
   "repository": { "url": "https://github.com/johanschnor/eops-server", "source": "github" },
-  "version": "2026.12.16",
+  "version": "2026.12.16.1",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "eops-server",
-      "version": "2026.12.16",
+      "version": "2026.12.16.1",
       "runtimeHint": "uvx",
       "transport": { "type": "stdio" },
       "packageArguments": [],

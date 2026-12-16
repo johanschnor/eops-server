@@ -81,3 +81,17 @@ def test_claude_connector_oauth(env):
         assert tools.status_code == 200, tools.text
         names = [t["name"] for t in tools.json()["result"]["tools"]]
         assert {"omraader", "energi_naeste_dogn", "flytteforslag", "procesprofil", "eops_status"} <= set(names)
+
+
+def test_nyt_omraade_hentes_i_baggrunden(env, monkeypatch):
+    """A request for an area without history starts fetching it and is told to try again, instead of hanging."""
+    import threading
+    case = FIX["cases"][2]  # DE
+    s = EopsServer({**env, "EOPS_HISTORIK_VENT_S": "0.2"})
+    hold = threading.Event()
+    monkeypatch.setattr("eops.server.history_spot", lambda *a, **k: hold.wait(5))
+    monkeypatch.setattr("eops.server.history_co2", lambda *a, **k: None)
+    c = TestClient(s.app())
+    r = c.post("/api/bc/flytteforslag", json=case["body"], headers={"authorization": f"Bearer {KEY}"})
+    hold.set()
+    assert r.status_code == 503 and r.json()["kode"] == "henter_historik" and "DE" in r.json()["besked"] and r.headers["retry-after"] == "300"

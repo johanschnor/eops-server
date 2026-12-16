@@ -103,7 +103,8 @@ def fabrik_fra_bc(body, fetch=None, lookup_fetch=None, now=None, dato=None, maal
             "vendors": body.get("vendors") or [], "output": [], "extension": ext}
     # The price area: as set in the ERP; in Denmark without one, from the address's postcode (DK1 west of the Great Belt).
     m = re.search(r"\b(\d{4})\b(?!.*\b\d{4}\b)", svar.get("adresse") or "")
-    area = str(svar["omraade"]).upper() if svar.get("omraade") else omraade_fra_postnummer(m[1]) if m else "DK1"
+    # Business Central's enum names cannot hold a hyphen, so it sends IT_CNOR for IT-CNOR.
+    area = str(svar["omraade"]).upper().replace("_", "-") if svar.get("omraade") else omraade_fra_postnummer(m[1]) if m else "DK1"
     if area not in AREAS:
         return {"fejl": {"status": "fejl", "besked": f"Ukendt prisområde {svar.get('omraade')}. Brug {', '.join(AREAS)}."}}
     dk = area.startswith("DK")

@@ -110,7 +110,7 @@ msgstr ""
 
 #. module: eops_planning
 #: model:ir.model.fields,help:eops_planning.field_eops_settings__price_area
-msgid "Decides the electricity prices, the CO2 and the time zone. Sweden, Norway, Finland, the Baltics, Spain, Portugal and Greece need an ENTSO-E key on the server."
+msgid "Decides the electricity prices, the CO2 and the time zone. Every EU price zone, Norway and Switzerland are here; only Ireland needs an ENTSO-E key on the server."
 msgstr ""
 
 #. module: eops_planning
@@ -834,4 +834,74 @@ msgstr ""
 #. odoo-python
 #: code:addons/eops_planning/models/eops_suggestion.py:0
 msgid "Tick \"Send data to my EOPS server\" under Manufacturing > Configuration > EOPS Setup first. Nothing is sent to the server before that."
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__cz
+msgid "Czechia"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__sk
+msgid "Slovakia"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__hu
+msgid "Hungary"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__si
+msgid "Slovenia"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__hr
+msgid "Croatia"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__ro
+msgid "Romania"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__bg
+msgid "Bulgaria"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__it_cnor
+msgid "Italy: Centre-North"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__it_csud
+msgid "Italy: Centre-South"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__it_sud
+msgid "Italy: South"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__it_cala
+msgid "Italy: Calabria"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__it_sici
+msgid "Italy: Sicily"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__it_sard
+msgid "Italy: Sardinia"
+msgstr ""
+
+#. module: eops_planning
+#: model:ir.model.fields.selection,name:eops_planning.selection__eops_settings__price_area__ie
+msgid "Ireland and Northern Ireland"
 msgstr ""

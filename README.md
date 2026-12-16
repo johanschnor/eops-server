@@ -65,8 +65,8 @@ eops-server
 
 The server listens on port 8080 and must be reachable over HTTPS from the ERP (Business Central in the cloud runs at Microsoft). Then install the ERP side:
 
-- **Business Central:** the extension in [`erp/business-central`](erp/business-central). Its setup page takes the server's address and the key.
-- **Odoo 18:** the module in [`erp/odoo`](erp/odoo).
+- **Business Central:** download `EOPS_BusinessCentral_<version>.app` from [Releases](https://github.com/johanschnor/eops-server/releases/latest) and upload it under *Extension Management* (try it in a sandbox first). The source is in [`erp/business-central`](erp/business-central). Its setup page takes the server's address and the key.
+- **Odoo 18:** download `eops_planning-<version>.zip` from [Releases](https://github.com/johanschnor/eops-server/releases/latest) and unpack it into your addons path, or use [`erp/odoo`](erp/odoo).
 - **Monitor ERP:** no extension. Set `MONITOR_URL`, `MONITOR_FIRMA`, `MONITOR_BRUGER`, `MONITOR_KODE` (and `MONITOR_CA_FIL` for Monitor's own certificate); the planner uses `/planlaegger` on the server.
 
 Settings (environment variables):
@@ -75,7 +75,7 @@ Settings (environment variables):
 |---|---|
 | `EOPS_API_NOEGLE` | the key the ERP sends, at least 32 characters |
 | `EOPS_DATA_DIR` | where the price history and the learned line factors are kept (default `./eops-data`) |
-| `EOPS_OMRAADE` | the price area, so its two-year price history is fetched at startup |
+| `EOPS_OMRAADE` | the price area, so its two-year price history is fetched at startup (a request for an area without history starts fetching it and is told to try again in 5 minutes) |
 | `ENTSOE_API_TOKEN` | only for Ireland (IE) |
 | `ELOVERBLIK_TOKEN` | Denmark: the company's Eloverblik key, to learn each line's real power |
 | `EOPS_FRYS_TIMER` | frozen zone: the first 0–72 hours of the plan that no move may touch (default 0) |

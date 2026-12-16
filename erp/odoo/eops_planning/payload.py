@@ -25,13 +25,16 @@ try:
 except ImportError:  # pragma: no cover
     ZoneInfo = None
 
-# Each price area's time zone, as on the server (lib/europa.js). Capacity entries are sent in the factory's local time.
+# Each price area's time zone, as on the server (eops/europa.py). Capacity entries are sent in the factory's local time.
 TZ = {"DK1": "Europe/Copenhagen", "DK2": "Europe/Copenhagen", "DE": "Europe/Berlin", "NL": "Europe/Amsterdam", "BE": "Europe/Brussels",
       "FR": "Europe/Paris", "AT": "Europe/Vienna", "CH": "Europe/Zurich", "PL": "Europe/Warsaw", "IT": "Europe/Rome",
       "SE1": "Europe/Stockholm", "SE2": "Europe/Stockholm", "SE3": "Europe/Stockholm", "SE4": "Europe/Stockholm",
       "NO1": "Europe/Oslo", "NO2": "Europe/Oslo", "NO3": "Europe/Oslo", "NO4": "Europe/Oslo", "NO5": "Europe/Oslo",
       "FI": "Europe/Helsinki", "EE": "Europe/Tallinn", "LV": "Europe/Riga", "LT": "Europe/Vilnius", "ES": "Europe/Madrid",
-      "PT": "Europe/Lisbon", "GR": "Europe/Athens"}
+      "PT": "Europe/Lisbon", "GR": "Europe/Athens", "CZ": "Europe/Prague", "SK": "Europe/Bratislava", "HU": "Europe/Budapest",
+      "SI": "Europe/Ljubljana", "HR": "Europe/Zagreb", "RO": "Europe/Bucharest", "BG": "Europe/Sofia", "IT-CNOR": "Europe/Rome",
+      "IT-CSUD": "Europe/Rome", "IT-SUD": "Europe/Rome", "IT-CALA": "Europe/Rome", "IT-SICI": "Europe/Rome", "IT-SARD": "Europe/Rome",
+      "IE": "Europe/Dublin"}
 AREAS = list(TZ)
 # Odoo manufacturing order states: draft and confirmed can be moved; in progress is shown but left to the planner.
 MOVABLE = ("draft", "confirmed")

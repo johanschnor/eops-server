@@ -39,7 +39,7 @@ page 50110 "EOPS Planning Setup"
             {
                 Caption = 'Factory';
 
-                field("Price Area"; Rec."Price Area") { ToolTip = 'The electricity price area the factory is in. In Denmark it is DK1 west of the Great Belt and DK2 east of it. Areas outside Denmark and Central Europe need an ENTSO-E key on the EOPS server.'; }
+                field("Price Area"; Rec."Price Area") { ToolTip = 'The electricity price area the factory is in. In Denmark it is DK1 west of the Great Belt and DK2 east of it. Every EU price zone, Norway and Switzerland are here; only Ireland needs an ENTSO-E key on the EOPS server.'; }
                 field(Address; Rec.Address) { ToolTip = 'In Denmark the address is used to find the grid company and its tariff hour by hour. Outside Denmark use your own grid tariff instead.'; }
                 field("Tariff Level"; Rec."Tariff Level") { ToolTip = 'The tariff level at the Danish grid company, for example B lav or C.'; }
                 field("Shift Start Hour"; Rec."Shift Start Hour") { ToolTip = 'When the shift starts on weekdays.'; }

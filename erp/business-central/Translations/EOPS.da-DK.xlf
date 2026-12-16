@@ -982,8 +982,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Pallet Places - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2493340829 - Control 3825879838 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The electricity price area the factory is in. In Denmark it is DK1 west of the Great Belt and DK2 east of it. Areas outside Denmark and Central Europe need an ENTSO-E key on the EOPS server.</source>
-          <target state="translated">Elprisområdet, fabrikken ligger i. I Danmark er det DK1 vest for Storebælt og DK2 øst for. Områderne uden for Danmark og Centraleuropa kræver en ENTSO-E-nøgle på EOPS-serveren.</target>
+          <source>The electricity price area the factory is in. In Denmark it is DK1 west of the Great Belt and DK2 east of it. Every EU price zone, Norway and Switzerland are here; only Ireland needs an ENTSO-E key on the EOPS server.</source>
+          <target state="translated">Det elprisområde, fabrikken ligger i. I Danmark er det DK1 vest for Storebælt og DK2 øst for. Alle EU's prisområder, Norge og Schweiz er her; kun Irland kræver en ENTSO-E-nøgle på EOPS-serveren.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOPS Planning Setup - Control Price Area - Property ToolTip</note>
         </trans-unit>
@@ -1227,11 +1227,23 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue BE - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3593386967 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>BG (Bulgaria)</source>
+          <target state="translated">BG (Bulgarien)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue BG - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Enum 1037539509 - EnumValue 3223824621 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>CH (Switzerland)</source>
           <target state="translated">CH (Schweiz)</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue CH - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 335220107 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CZ (Czechia)</source>
+          <target state="translated">CZ (Tjekkiet)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue CZ - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 1037539509 - EnumValue 1899891083 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>DE (Germany and Luxembourg)</source>
@@ -1281,11 +1293,65 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue GR - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 2905005406 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>HR (Croatia)</source>
+          <target state="translated">HR (Kroatien)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue HR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 2736096383 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>HU (Hungary)</source>
+          <target state="translated">HU (Ungarn)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue HU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 4279623888 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IE (Ireland and Northern Ireland)</source>
+          <target state="translated">IE (Irland og Nordirland)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue IE - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Enum 1037539509 - EnumValue 960171255 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>IT (Northern Italy)</source>
           <target state="translated">IT (Norditalien)</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue IT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3485706319 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IT-CALA (Italy: Calabria)</source>
+          <target state="translated">IT-CALA (Italien: Calabrien)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue IT_CALA - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 992445118 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IT-CNOR (Italy: Centre-North)</source>
+          <target state="translated">IT-CNOR (Italien: Centro-Nord)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue IT_CNOR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3694308789 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IT-CSUD (Italy: Centre-South)</source>
+          <target state="translated">IT-CSUD (Italien: Centro-Sud)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue IT_CSUD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3834238930 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IT-SARD (Italy: Sardinia)</source>
+          <target state="translated">IT-SARD (Italien: Sardinien)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue IT_SARD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 743101006 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IT-SICI (Italy: Sicily)</source>
+          <target state="translated">IT-SICI (Italien: Sicilien)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue IT_SICI - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 648917196 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IT-SUD (Italy: South)</source>
+          <target state="translated">IT-SUD (Italien: Syd)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue IT_SUD - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 1037539509 - EnumValue 3115846252 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>LT (Lithuania)</source>
@@ -1347,6 +1413,12 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue PT - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 2833176991 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RO (Romania)</source>
+          <target state="translated">RO (Rumænien)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue RO - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Enum 1037539509 - EnumValue 2143328729 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>SE1 (Sweden: Luleå)</source>
           <target state="translated">SE1 (Sverige: Luleå)</target>
@@ -1370,6 +1442,18 @@
           <target state="translated">SE4 (Sverige: Malmö)</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue SE4 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 3928705254 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>SI (Slovenia)</source>
+          <target state="translated">SI (Slovenien)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue SI - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1037539509 - EnumValue 2653312020 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>SK (Slovakia)</source>
+          <target state="translated">SK (Slovakiet)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOPS Price Area - EnumValue SK - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 118567381 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Priority</source>

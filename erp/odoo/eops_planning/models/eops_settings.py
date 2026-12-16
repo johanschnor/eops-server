@@ -6,7 +6,10 @@ AREA_NAMES = {"DK1": "Denmark West (DK1)", "DK2": "Denmark East (DK2)", "DE": "G
               "FR": "France", "AT": "Austria", "CH": "Switzerland", "PL": "Poland", "IT": "Northern Italy", "SE1": "Sweden: Luleå (SE1)",
               "SE2": "Sweden: Sundsvall (SE2)", "SE3": "Sweden: Stockholm (SE3)", "SE4": "Sweden: Malmö (SE4)", "NO1": "Norway: Oslo (NO1)",
               "NO2": "Norway: Kristiansand (NO2)", "NO3": "Norway: Trondheim (NO3)", "NO4": "Norway: Tromsø (NO4)", "NO5": "Norway: Bergen (NO5)",
-              "FI": "Finland", "EE": "Estonia", "LV": "Latvia", "LT": "Lithuania", "ES": "Spain", "PT": "Portugal", "GR": "Greece"}
+              "FI": "Finland", "EE": "Estonia", "LV": "Latvia", "LT": "Lithuania", "ES": "Spain", "PT": "Portugal", "GR": "Greece",
+              "CZ": "Czechia", "SK": "Slovakia", "HU": "Hungary", "SI": "Slovenia", "HR": "Croatia", "RO": "Romania", "BG": "Bulgaria",
+              "IT-CNOR": "Italy: Centre-North", "IT-CSUD": "Italy: Centre-South", "IT-SUD": "Italy: South", "IT-CALA": "Italy: Calabria",
+              "IT-SICI": "Italy: Sicily", "IT-SARD": "Italy: Sardinia", "IE": "Ireland and Northern Ireland"}
 
 
 class EopsSettings(models.Model):
@@ -20,8 +23,8 @@ class EopsSettings(models.Model):
     server_url = fields.Char("EOPS Server", help="The company's own EOPS server, e.g. https://eops.yourcompany.com")
     api_key = fields.Char("API Key", groups="mrp.group_mrp_manager", help="The key the server was set up with (EOPS_API_NOEGLE).")
     price_area = fields.Selection([(a, AREA_NAMES[a]) for a in AREAS], "Price Area", default="DK1", required=True,
-                                  help="Decides the electricity prices, the CO2 and the time zone. Sweden, Norway, Finland, the Baltics, Spain, "
-                                       "Portugal and Greece need an ENTSO-E key on the server.")
+                                  help="Decides the electricity prices, the CO2 and the time zone. Every EU price zone, Norway and Switzerland are here; "
+                                       "only Ireland needs an ENTSO-E key on the server.")
     address = fields.Char("Factory Address (for the Grid Tariff)", help="Denmark only: the grid company and its tariff are found from the address.")
     tariff_level = fields.Char("Tariff Level", default="B lav")
     own_tariff = fields.Boolean("Own Grid Tariff", help="Outside Denmark: the grid tariff from your contract. Without it, no grid tariff is counted.")

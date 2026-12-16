@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "eops-server"
-version = "2026.12.16"
+version = "2026.12.16.1"
 description = "Energy-Optimized Production Scheduling: moves production orders to the cheapest and greenest hours, with hourly day-ahead prices and CO₂ for every EU price zone. Free to use."
 readme = "README.md"
 requires-python = ">=3.10"

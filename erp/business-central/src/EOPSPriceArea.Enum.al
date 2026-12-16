@@ -1,5 +1,6 @@
-// The electricity price area the factory is in. Denmark comes from Energinet, Central Europe from Energy-Charts and the
-// other areas from ENTSO-E (the EOPS server then needs ENTSOE_API_TOKEN). Each area has its own time zone on the server. The value names are sent to the server.
+// The electricity price area the factory is in: Denmark, every EU price zone, Norway and Switzerland. Denmark comes from
+// Energinet, Ireland from ENTSO-E (the EOPS server then needs ENTSOE_API_TOKEN), all others from Energy-Charts. Each area
+// has its own time zone on the server. The value names are sent to the server (IT_CNOR is read as IT-CNOR).
 enum 50103 "EOPS Price Area"
 {
     Extensible = false;
@@ -31,4 +32,18 @@ enum 50103 "EOPS Price Area"
     value(50; ES) { Caption = 'ES (Spain)'; }
     value(51; PT) { Caption = 'PT (Portugal)'; }
     value(52; GR) { Caption = 'GR (Greece)'; }
+    value(60; CZ) { Caption = 'CZ (Czechia)'; }
+    value(61; SK) { Caption = 'SK (Slovakia)'; }
+    value(62; HU) { Caption = 'HU (Hungary)'; }
+    value(63; SI) { Caption = 'SI (Slovenia)'; }
+    value(64; HR) { Caption = 'HR (Croatia)'; }
+    value(65; RO) { Caption = 'RO (Romania)'; }
+    value(66; BG) { Caption = 'BG (Bulgaria)'; }
+    value(70; IT_CNOR) { Caption = 'IT-CNOR (Italy: Centre-North)'; }
+    value(71; IT_CSUD) { Caption = 'IT-CSUD (Italy: Centre-South)'; }
+    value(72; IT_SUD) { Caption = 'IT-SUD (Italy: South)'; }
+    value(73; IT_CALA) { Caption = 'IT-CALA (Italy: Calabria)'; }
+    value(74; IT_SICI) { Caption = 'IT-SICI (Italy: Sicily)'; }
+    value(75; IT_SARD) { Caption = 'IT-SARD (Italy: Sardinia)'; }
+    value(80; IE) { Caption = 'IE (Ireland and Northern Ireland)'; }
 }

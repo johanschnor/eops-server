@@ -126,18 +126,18 @@ class EopsServer:
     # --- the price history at startup ------------------------------------------
     def omraader_at_varme(self) -> list:
         ind = ((self.seneste or {}).get("body") or {}).get("indstillinger") or (self.monitor_indstillinger() if self.monitor else {})
-        kendt = str(self.env.get("EOPS_OMRAADE") or ind.get("omraade") or "").upper()
+        kendt = str(self.env.get("EOPS_OMRAADE") or ind.get("omraade") or "").upper().replace("_", "-")
         if kendt:
             return [kendt] if kendt in AREAS else []
         m = re.search(r"\b(\d{4})\b(?!.*\b\d{4}\b)", ind.get("adresse") or "")
         return [omraade_fra_postnummer(m[1])] if m else ["DK1", "DK2"]
 
-    def opvarm(self):
+    def opvarm(self, omr=None):
         """The history for the forecast after tomorrow: about two years back, fetched once when the server starts and
         kept in the data folder; after that a call takes seconds and a restart only fetches the hours since. A failed
-        fetch is tried again every 10 minutes."""
-        omr = self.omraader_at_varme()
-        if not omr:
+        fetch is tried again every 10 minutes. omr: the areas (default the server's own)."""
+        omr = omr or self.omraader_at_varme()
+        if not omr or self.opvarmning:
             return
         t0 = time.time()
         to = now_ms()
@@ -155,11 +155,30 @@ class EopsServer:
             except Exception as err:  # noqa: BLE001
                 self.status["historik"] = f"fejl: {err}"
                 print(f"OBS: prishistorikken for {' og '.join(omr)} kunne ikke hentes nu ({err}). Prøver igen om 10 minutter.", flush=True)
-                threading.Timer(600, self.opvarm).start()
+                threading.Timer(600, lambda: self.opvarm(omr)).start()
             finally:
                 self.opvarmning = None
                 done.set()
         threading.Thread(target=run, daemon=True).start()
+
+    def har_historik(self, area) -> bool:
+        return os.path.exists(os.path.join(self.data, "historik", f"spot-{area}.json"))
+
+    def omraade_i(self, body) -> str | None:
+        """The price area a request is for, as bcforslag.py reads it."""
+        ind = (body or {}).get("indstillinger") or {}
+        if ind.get("omraade"):
+            a = str(ind["omraade"]).upper().replace("_", "-")
+            return a if a in AREAS else None
+        m = re.search(r"\b(\d{4})\b(?!.*\b\d{4}\b)", ind.get("adresse") or "")
+        return omraade_fra_postnummer(m[1]) if m else "DK1"
+
+    def varm_omraade(self, body):
+        """A request for an area whose history the server does not have yet starts fetching it in the background, so
+        the request does not hang for minutes (longer than the ERP waits); it is then told to try again."""
+        area = self.omraade_i(body)
+        if area and not self.har_historik(area) and not self.opvarmning:
+            self.opvarm([area])
 
     def vent_paa_historik(self, s=None):
         """Waits up to s seconds for the history being fetched. Gives None when it is ready, else what to tell the caller."""
@@ -216,6 +235,7 @@ class EopsServer:
         if not self.busy.acquire(blocking=False):
             return JSONResponse({"status": "fejl", "besked": "Forslagene er ved at blive beregnet. Prøv igen om et øjeblik."}, status_code=429)
         try:
+            self.varm_omraade(body)
             venter = await anyio.to_thread.run_sync(self.vent_paa_historik)
             if venter:
                 return JSONResponse({"status": "fejl", "kode": "henter_historik", "besked": venter}, status_code=503, headers={"Retry-After": "300"})
@@ -480,7 +500,10 @@ def main(argv=None):
     if a.ny_noegle:
         print(secrets.token_urlsafe(36))
         return
+    import logging
+
     import uvicorn
+    logging.getLogger("httpx").setLevel(logging.WARNING)  # one line per outside call is noise in the server's log
     s = EopsServer()
     port = a.port or int(os.environ.get("PORT") or 8080)
     print(f"EOPS-server {__version__} på port {port}. Data i {s.data}.", flush=True)

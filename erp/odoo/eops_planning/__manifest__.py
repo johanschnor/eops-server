@@ -13,7 +13,7 @@ sent until a manager ticks "Send data to my EOPS server" under EOPS Setup. Then 
 operations, bills of materials, work centers, stock, open sales and purchase lines and the EOPS settings are sent to
 that server, and nowhere else.
 """,
-    "version": "18.0.1.0.1",
+    "version": "18.0.1.1.0",
     "category": "Manufacturing/Manufacturing",
     "author": "Johan Schnor",
     "support": "contact.offlist@gmail.com",

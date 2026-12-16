@@ -92,7 +92,7 @@ def register_tools(server, hent_seneste=lambda: None, hent_kalibrering=lambda: N
     def energi_naeste_dogn(omraade: Annotated[AreaCode | None, Field(description="Price area, e.g. DK1, DE, FR, SE3, IT-SUD (see omraader). Default: the company's area, else DK1.")] = None) -> str:
         try:
             s = hent_seneste()
-            area = omraade or str(((s or {}).get("body") or {}).get("indstillinger", {}).get("omraade") or "DK1").upper()
+            area = omraade or str(((s or {}).get("body") or {}).get("indstillinger", {}).get("omraade") or "DK1").upper().replace("_", "-")
             e, rows = _hours(area, fetch)
             def top(k, n=5):
                 return sorted((r for r in rows if r[k] is not None), key=lambda r: r[k])[:n]
