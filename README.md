@@ -65,7 +65,7 @@ eops-server
 
 The server listens on port 8080 and must be reachable over HTTPS from the ERP (Business Central in the cloud runs at Microsoft). Then install the ERP side:
 
-- **Business Central:** download `EOPS_BusinessCentral_<version>.app` from [Releases](https://github.com/johanschnor/eops-server/releases/latest) and upload it under *Extension Management* (try it in a sandbox first). The source is in [`erp/business-central`](erp/business-central). Its setup page takes the server's address and the key.
+- **Business Central:** download `EOPS_BusinessCentral_<version>.zip` from [Releases](https://github.com/johanschnor/eops-server/releases/latest), unzip it and upload the `.app` under *Extension Management* (try it in a sandbox first). The source is in [`erp/business-central`](erp/business-central). Its setup page takes the server's address and the key.
 - **Odoo 18:** download `eops_planning-<version>.zip` from [Releases](https://github.com/johanschnor/eops-server/releases/latest) and unpack it into your addons path, or use [`erp/odoo`](erp/odoo).
 - **Monitor ERP:** no extension. Set `MONITOR_URL`, `MONITOR_FIRMA`, `MONITOR_BRUGER`, `MONITOR_KODE` (and `MONITOR_CA_FIL` for Monitor's own certificate); the planner uses `/planlaegger` on the server.
 
