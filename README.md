@@ -2,6 +2,8 @@
 
 <!-- mcp-name: io.github.johanschnor/eops-server -->
 
+[![EOPS MCP server](https://mcprush.com/badge/eops-mcp/card.svg)](https://mcprush.com/to/eops-mcp?ref=badge)
+
 **EOPS moves production orders to the cheapest and greenest hours, without a single delivery slipping.** It reads the planner's own production orders from the ERP system (Business Central, Odoo or Monitor ERP), prices every hour of the next 14 days with the real day-ahead electricity price and CO₂ intensity, and suggests a few concrete changes: move this order, swap these two, split that one. The planner accepts or rejects them in the ERP.
 
 **Hourly day-ahead price and CO₂ for every EU price zone.** EOPS fetches the day-ahead spot price and the grid's CO₂ intensity hour by hour for **40 price areas**: Denmark (DK1, DK2), every EU country with a coupled day-ahead market (every bidding zone, including Italy's seven and Sweden's four), Norway (NO1–NO5) and Switzerland. Hours that are not published yet are forecast from earlier years and recent weeks, and the forecast's own error is carried into every decision.
